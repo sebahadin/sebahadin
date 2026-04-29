@@ -85,64 +85,6 @@ I'm a **Junior at New York University Abu Dhabi**, pursuing a **Bachelor of Scie
 
 </div>
 
----
-
-## Featured Projects
-
-<div align="center">
-
-### 🔍 [File Search Engine](https://github.com/sebahadin)
-**Multithreaded Java Applications**
-
-</div>
-
-```
-🚀 4× faster performance than sequential search
-⚡ Scans 1000+ files in under 200ms
-🏗️ Implements Singleton, Factory, and Strategy patterns
-🎯 Supports 20+ file types with edge case handling
-```
-
-**Tech Stack:** `Java` `Concurrency` `Multithreading` `OOP Design Patterns`
-
----
-
-<div align="center">
-
-### 😊 [Facial Expression Recognition](https://github.com/sebahadin)
-**Real-Time Emotion Classification with Deep Learning**
-
-</div>
-
-```
-🎯 70% accuracy on 7 emotion classes
-📊 Trained on 35,000+ labeled images
-📹 Real-time webcam inference
-☁️ Deployed on Hugging Face for public access
-```
-
-**Tech Stack:** `Python` `PyTorch` `CNN` `Streamlit` `Hugging Face`
-
----
-
-<div align="center">
-
-### 🐛 [Insect Detection System](https://github.com/sebahadin)
-**Computer Vision Pipeline for Species Classification**
-
-</div>
-
-```
-✨ 90% precision, 86% recall on real-world data
-🎯 Classifies 20+ insect species
-📦 Organized 100,000+ image dataset
-🔥 Multi-GPU training with PyTorch
-🤖 Leveraged SAM for segmentation
-```
-
-**Tech Stack:** `Python` `PyTorch` `Computer Vision` `CNNs` `Multi-GPU Training`
-
----
 
 <div align="center">
 
