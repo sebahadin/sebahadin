@@ -18,11 +18,6 @@
 
 I'm a **Junior at New York University Abu Dhabi**, pursuing a **Bachelor of Science in Computer Science** (Expected May 2027). I'm passionate about building scalable backend systems and applying AI/ML to solve real-world problems.
 
-**Core Interests:**
-- Backend Development & Database Optimization
-- Machine Learning & Deep Learning
-- Computer Vision & Image Processing
-- High-Performance Computing & Concurrent Systems
 
 ---
 
