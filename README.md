@@ -16,7 +16,7 @@
 
 ## 🎓 About Me
 
-I'm a **Junior at New York University Abu Dhabi**, pursuing a **Bachelor of Science in Computer Science** (Expected May 2027). I'm passionate about building scalable backend systems and applying AI/ML to solve real-world problems.
+I'm a **Junior at NYU**, pursuing a **Bachelor of Science in Computer Science** (Expected May 2029). I'm passionate about building scalable backend systems and applying AI/ML to solve real-world problems.
 
 
 ---
