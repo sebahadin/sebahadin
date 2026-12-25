@@ -1,15 +1,27 @@
-# Hi, I’m Sebahadin
+<img src="./profile-art/skyline.svg" width="100%" alt="">
 
-**Backend & AI Engineer** · New York, NY
+<h1 align="center">Hi, I’m Sebahadin Denur</h1>
 
-I’m a computer science student at **New York University** interested in building **scalable backend systems** and **full-stack AI pipelines**.
+<p align="center"><strong>Backend &amp; AI Engineer</strong> · New York, NY</p>
+
+I’m a computer science student at **New York University** interested in building **scalable backend systems** and **full-stack AI applications**. I develop REST APIs with Node.js and FastAPI. I also build end-to-end AI workflows that use retrieval-augmented generation (RAG) to ground answers in source documents.
 
 ## Selected Projects
 
-- **[Classmate](https://github.com/sebahadin/AI-study-heper)** · Built a full-stack study platform with React and FastAPI. Used LangGraph to coordinate AI agents that summarize course documents, answer questions with citations, and recommend review topics based on user activity and performance. Improved the RAG pipeline **Recall@6** from **82.40%** with LLM-based reranking to **86.74%** with hybrid search on a 138-question benchmark.
-- **[SwapBay](https://github.com/agile-students-fall2025/4-final-swapbay)** · Built **20+ REST API endpoints** with Node.js and Express for marketplace authentication, listings, offers, and messaging.
-- **[Facial Expression Recognition](https://huggingface.co/spaces/Sebahadin1234/Facial_Expression_Recognition_Deep_Learning)** · Trained a PyTorch model on **35,000+ labeled images** and webcam data, achieving **70% accuracy**.
-- **[Multilingual Dictionary](https://github.com/sebahadin/Multilingual-Dictionary)** · Built a C++ dictionary with **50,000+ word pairs** and **80% faster lookups** than a file search.
+<table>
+  <tr>
+    <td><strong><a href="https://github.com/sebahadin/AI-study-heper">Classmate</a></strong> · Built a full-stack study platform with React, Express, and FastAPI. Used LangGraph to coordinate AI agents that summarize course documents, answer questions with citations, and recommend review topics based on user activity and performance. Improved the RAG pipeline <strong>Recall@6</strong> from <strong>82.40%</strong> with LLM-based reranking to <strong>86.74%</strong> with hybrid search on a 138-question benchmark.</td>
+  </tr>
+  <tr>
+    <td><strong><a href="https://github.com/agile-students-fall2025/4-final-swapbay">SwapBay</a></strong> · Built <strong>20+ REST API endpoints</strong> with Node.js and Express for authentication, listings, offers, and messaging. Integrated MongoDB using <strong>4 data models</strong> to replace mock data with persistent storage.</td>
+  </tr>
+  <tr>
+    <td><strong><a href="https://huggingface.co/spaces/Sebahadin1234/Facial_Expression_Recognition_Deep_Learning">Facial Expression Recognition</a></strong> · Trained a PyTorch model on <strong>35,000+ labeled images</strong> and webcam data, achieving <strong>70% accuracy</strong>.</td>
+  </tr>
+  <tr>
+    <td><strong><a href="https://github.com/sebahadin/Multilingual-Dictionary">Multilingual Dictionary</a></strong> · Built a C++ dictionary with <strong>50,000+ word pairs</strong> and <strong>80% faster lookups</strong> than a file search.</td>
+  </tr>
+</table>
 
 ## Tech Stack
 
@@ -20,5 +32,3 @@ I’m a computer science student at **New York University** interested in buildi
 ### AI/ML
 
 ![LLMs](https://img.shields.io/badge/LLMs-483D8B?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-6941C6?style=flat-square) ![Vector DB](https://img.shields.io/badge/Vector%20DB-4338CA?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-134E4A?style=flat-square&logo=langgraph&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![PyTorch](https://img.shields.io/badge/PyTorch-DE441E?style=flat-square&logo=pytorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=black)
-
-
